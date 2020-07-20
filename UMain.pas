@@ -11,10 +11,10 @@ uses
   dxSkinsCore, dxSkinsDefaultPainters,
   cxDataStorage, cxEdit, cxNavigator, Data.DB, dxmdaset,
   cxGridCustomTableView, cxGridTableView, cxGridCustomView, cxClasses,
-  cxGrid, NxColumns6, NxGridView6, NxControls6, NxCustomGrid6,
-  NxVirtualGrid6, NxGrid6, AlphaCAMRouter_TLB, UniProvider, MySQLUniProvider,
+  cxGrid, NxControls6,
+  AlphaCAMRouter_TLB, UniProvider, MySQLUniProvider,
   MemDS, DBAccess, Uni, cxContainer, cxTextEdit, cxMaskEdit, cxButtonEdit,
-  Vcl.Menus, cxButtons, RzButton, UniDacVcl, Vcl.Mask, RzEdit, RzBtnEdt,
+  Vcl.Menus, RzButton, UniDacVcl, Vcl.Mask, RzEdit, RzBtnEdt,
   RzCommon, RzForms;
 
 type
