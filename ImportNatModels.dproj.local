@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<BorlandProject>
+	<Transactions>
+    <Transaction>2020/04/02 11:01:08.000.799,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/04/16 11:01:27.000.078,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/04/16 15:59:00.000.389,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/04/16 16:03:08.000.175,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/05/02 11:57:17.000.922,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/05/06 12:04:09.000.025,=C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas</Transaction>
+    <Transaction>2020/05/06 13:49:03.000.123,=C:\Users\user\Documents\Embarcadero\Studio\20.0\Imports\AlphaCAMRouter_TLB.pas</Transaction>
+    <Transaction>2020/05/06 13:56:18.000.542,C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.dfm=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\UMain.dfm</Transaction>
+    <Transaction>2020/05/06 13:56:18.000.542,C:\Users\user\Documents\Embarcadero\Studio\Projects\Unit1.pas=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\UMain.pas</Transaction>
+    <Transaction>2020/05/06 13:56:30.000.082,C:\Users\user\Documents\Embarcadero\Studio\Projects\Project1.dproj=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\ImportNatModels.dproj</Transaction>
+    <Transaction>2020/05/06 17:14:16.000.238,=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\Unit1.pas</Transaction>
+    <Transaction>2020/05/06 17:23:53.000.326,C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\Unit1.pas=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\UModello.pas</Transaction>
+    <Transaction>2020/05/06 18:47:55.000.447,=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\LibXL.pas</Transaction>
+    <Transaction>2020/05/12 10:14:30.000.375,=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\Unit1.pas</Transaction>
+    <Transaction>2020/05/12 10:16:05.000.610,C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\Unit1.dfm=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\UMaterialeMapping.dfm</Transaction>
+    <Transaction>2020/05/12 10:16:05.000.610,C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\Unit1.pas=C:\Users\user\Documents\Embarcadero\Studio\Projects\ImportNatModels\UMaterialeMapping.pas</Transaction>
+  </Transactions>
+</BorlandProject>
