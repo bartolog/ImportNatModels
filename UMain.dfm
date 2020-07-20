@@ -282,6 +282,7 @@ object MainForm: TMainForm
     Caption = 'Aggiornamento'
     TabOrder = 7
     Visible = False
+    OnClick = chkAggiornaClick
   end
   object dlgOpen1: TOpenDialog
     Filter = 'File excel|*.xlsx| *.xls|Tutti i files|*.*'

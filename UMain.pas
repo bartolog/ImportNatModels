@@ -66,6 +66,7 @@ type
     procedure btnSchedaTecnicaClick(Sender: TObject);
     procedure RzFormState1SaveState(Sender: TObject);
     procedure RzFormState1RestoreState(Sender: TObject);
+    procedure chkAggiornaClick(Sender: TObject);
   private
     { Private declarations }
     alphacam: IAlphaCamApp;
@@ -142,6 +143,11 @@ procedure TMainForm.btnSchedaTecnicaClick(Sender: TObject);
 begin
   EsportaInExcel;
   ShowMessage('Tutt a'' post');
+end;
+
+procedure TMainForm.chkAggiornaClick(Sender: TObject);
+begin
+         // aggiungere le funzionalità per effettuare l'aggiornamento
 end;
 
 procedure TMainForm.CopiaDxf(srcdxf1, destdxf2: string);
