@@ -1,0 +1,85 @@
+Import Nat Models Next - prerequisiti PC operativo
+
+Software richiesto
+
+1. Windows con accesso alla rete aziendale.
+2. ALPHACAM 2025 installato e con licenza attiva.
+3. Macro ALPHACAM disponibili:
+   - Artigianato.NatuzziUtility.EliminaLayersInutili
+   - Artigianato.NatuzziUtility.SetDatiSagoma
+   - Artigianato.NatuzziUtility.GetRectXY
+   - Artigianato.NatuzziUtility.IsThereBussole
+4. Accesso rete al database MySQL:
+   - Server: 192.168.10.177
+   - Porta: 3306
+   - Database: falegnameria_fusti
+   - Utente/password configurati in Database.ini
+
+File inclusi nel pacchetto
+
+- ImportNatModelsNext.exe
+- libxl.dll
+- Database.ini
+- MaterialeMapping.ini
+- README.md
+- Install-ImportNatModelsNext.ps1
+- Uninstall-ImportNatModelsNext.ps1
+- Prerequisiti.txt
+
+Installer alternativi
+
+- Install-ImportNatModelsNext.ps1 installa dal pacchetto zip.
+- Installer\ImportNatModelsNext.iss genera un setup Inno Setup:
+  dist\ImportNatModelsNextSetup.exe
+
+Installazione
+
+1. Estrarre il pacchetto zip in una cartella temporanea.
+2. Aprire PowerShell nella cartella estratta.
+3. Avviare:
+
+   powershell -ExecutionPolicy Bypass -File .\Install-ImportNatModelsNext.ps1
+
+L'app viene installata in:
+
+   %PROGRAMFILES%\ImportNatModelsNext
+
+L'installer crea anche i collegamenti su Desktop e Menu Start.
+ALPHACAM richiede diritti amministrativi: installare e aggiornare l'app con un
+utente amministratore.
+
+Configurazioni
+
+- Database.ini contiene i parametri database. Non e modificabile
+  dall'interfaccia operatore.
+- MaterialeMapping.ini contiene la mappatura materiali ed e modificabile dalla
+  finestra "Mappatura materiali".
+- ImportNatModelsNext.ini viene creato automaticamente e salva le preferenze
+  dell'interfaccia, inclusa la skin scelta e l'URL del manifest aggiornamenti.
+- L'installer non sovrascrive Database.ini e MaterialeMapping.ini se gia
+  presenti, salvo uso del parametro -ForceConfig.
+
+Aggiornamenti automatici
+
+- Configurare in ImportNatModelsNext.ini:
+
+  [Aggiornamenti]
+  ManifestUrl=\\192.168.10.166\Apps_AutoUpdate\latest.json
+
+- Sul server devono essere pubblicati latest.json e il setup indicato nel campo
+  url del manifest.
+- Se sha256 e valorizzato nel manifest, l'app verifica il file scaricato prima
+  di avviare l'installer.
+
+Note operative
+
+- La scheda Excel Natuzzi e il modello devono essere selezionati
+  dall'interfaccia.
+- I PDF con le informazioni di foratura devono trovarsi nella stessa cartella
+  della scheda Excel o in una sua sottocartella: durante l'anteprima vengono
+  letti e le quote foro sono registrate nel campo Quote delle fasi.
+- Durante l'elaborazione ALPHACAM viene richiamata la macro IsThereBussole:
+  se trova bussole, la parte riceve una seconda fase con nota BUSSOLOTTI.
+- Le parti da pantografo usano tag 1-499 e codice lavorazione 01.
+- Le parti da sezionatrice/troncatrice usano tag da 500 in poi, con codice
+  lavorazione 02 o 03 secondo il materiale.

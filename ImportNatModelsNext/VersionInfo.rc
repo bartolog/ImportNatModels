@@ -1,0 +1,27 @@
+1 24 "ImportNatModelsNext.manifest"
+
+1 VERSIONINFO
+FILEVERSION 1,0,17,0
+PRODUCTVERSION 1,0,17,0
+FILEOS 0x4L
+FILETYPE 0x1L
+FILESUBTYPE 0x0L
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "041004E4"
+    BEGIN
+      VALUE "CompanyName", "Artigianato\0"
+      VALUE "FileDescription", "Import Nat Models Next\0"
+      VALUE "FileVersion", "1.0.17.0\0"
+      VALUE "InternalName", "ImportNatModelsNext\0"
+      VALUE "OriginalFilename", "ImportNatModelsNext.exe\0"
+      VALUE "ProductName", "Import Nat Models Next\0"
+      VALUE "ProductVersion", "1.0.17.0\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x0410, 1252
+  END
+END

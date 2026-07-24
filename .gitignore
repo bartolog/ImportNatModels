@@ -1,0 +1,24 @@
+# Dati locali e output di test
+/data test/
+/test-output/
+/tools/
+
+# Configurazione locale con credenziali
+/ImportNatModelsNext/Database.ini
+
+# Output di compilazione e distribuzione
+/ImportNatModelsNext/dist/
+/ImportNatModelsNext/__history/
+/ImportNatModelsNext/__recovery/
+*.dcu
+*.exe
+*.dll
+*.zip
+*.dproj.local
+*.identcache
+*.mes
+
+# File temporanei/editor
+*.~*
+*.bak
+*.tmp
